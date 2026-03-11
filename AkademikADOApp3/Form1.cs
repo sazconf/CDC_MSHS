@@ -38,5 +38,22 @@ namespace AkademikADOApp3
                 MessageBox.Show("Koneksi gagal: " + ex.Message);
             }
         }
+
+        private void btnDisconnect_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                if (conn != null && conn.State == System.Data.ConnectionState.Open)
+                {
+                    conn.Close();
+                    lblStatus.Text = "Status: Database Disconnected";
+                    MessageBox.Show("Koneksi ke database ditutup!");
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Gagal menutup koneksi: " + ex.Message);
+            }
+        }
     }
 }
