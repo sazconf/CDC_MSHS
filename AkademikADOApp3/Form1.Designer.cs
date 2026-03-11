@@ -35,7 +35,7 @@
             // 
             // btnConnect
             // 
-            this.btnConnect.Location = new System.Drawing.Point(211, 111);
+            this.btnConnect.Location = new System.Drawing.Point(80, 111);
             this.btnConnect.Name = "btnConnect";
             this.btnConnect.Size = new System.Drawing.Size(162, 23);
             this.btnConnect.TabIndex = 0;
@@ -45,7 +45,7 @@
             // 
             // btnDisconnect
             // 
-            this.btnDisconnect.Location = new System.Drawing.Point(422, 111);
+            this.btnDisconnect.Location = new System.Drawing.Point(275, 111);
             this.btnDisconnect.Name = "btnDisconnect";
             this.btnDisconnect.Size = new System.Drawing.Size(190, 23);
             this.btnDisconnect.TabIndex = 1;
@@ -56,7 +56,7 @@
             // lblStatus
             // 
             this.lblStatus.AutoSize = true;
-            this.lblStatus.Location = new System.Drawing.Point(379, 34);
+            this.lblStatus.Location = new System.Drawing.Point(238, 29);
             this.lblStatus.Name = "lblStatus";
             this.lblStatus.Size = new System.Drawing.Size(39, 16);
             this.lblStatus.TabIndex = 2;
