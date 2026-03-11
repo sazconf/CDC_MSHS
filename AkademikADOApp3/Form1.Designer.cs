@@ -37,9 +37,9 @@
             // 
             this.btnConnect.Location = new System.Drawing.Point(211, 111);
             this.btnConnect.Name = "btnConnect";
-            this.btnConnect.Size = new System.Drawing.Size(75, 23);
+            this.btnConnect.Size = new System.Drawing.Size(162, 23);
             this.btnConnect.TabIndex = 0;
-            this.btnConnect.Text = "Connect";
+            this.btnConnect.Text = "Connect Database";
             this.btnConnect.UseVisualStyleBackColor = true;
             this.btnConnect.Click += new System.EventHandler(this.button1_Click);
             // 
@@ -47,9 +47,9 @@
             // 
             this.btnDisconnect.Location = new System.Drawing.Point(422, 111);
             this.btnDisconnect.Name = "btnDisconnect";
-            this.btnDisconnect.Size = new System.Drawing.Size(91, 23);
+            this.btnDisconnect.Size = new System.Drawing.Size(190, 23);
             this.btnDisconnect.TabIndex = 1;
-            this.btnDisconnect.Text = "Disconnect";
+            this.btnDisconnect.Text = "Disconnect Database";
             this.btnDisconnect.UseVisualStyleBackColor = true;
             // 
             // label1
