@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Data.SqlClient;
 
 namespace AkademikADOApp3
 {
@@ -17,9 +18,25 @@ namespace AkademikADOApp3
             InitializeComponent();
         }
 
+        // Connection String
+        string connString = "Data Source=DESKTOP-RAM20FI\\APRILIYA;Initial Catalog=DBAkademikADO;Integrated Security=True";
+
+        // SqlConnection object
+        SqlConnection conn;
+
         private void button1_Click(object sender, EventArgs e)
         {
-
+            try
+            {
+                conn = new SqlConnection(connString);
+                conn.Open();
+                lblStatus.Text = "Status: Database Connected";
+                MessageBox.Show("Koneksi ke database berhasil!");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Koneksi gagal: " + ex.Message);
+            }
         }
     }
 }
