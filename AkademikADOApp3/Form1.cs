@@ -55,5 +55,10 @@ namespace AkademikADOApp3
                 MessageBox.Show("Gagal menutup koneksi: " + ex.Message);
             }
         }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

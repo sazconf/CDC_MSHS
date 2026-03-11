@@ -58,8 +58,9 @@
             this.lblStatus.AutoSize = true;
             this.lblStatus.Location = new System.Drawing.Point(379, 34);
             this.lblStatus.Name = "lblStatus";
-            this.lblStatus.Size = new System.Drawing.Size(0, 16);
+            this.lblStatus.Size = new System.Drawing.Size(39, 16);
             this.lblStatus.TabIndex = 2;
+            this.lblStatus.Text = "staus";
             // 
             // Form1
             // 
