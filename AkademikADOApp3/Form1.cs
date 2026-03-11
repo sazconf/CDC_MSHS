@@ -19,7 +19,7 @@ namespace AkademikADOApp3
         }
 
         // Connection String
-        string connString = "Data Source=DESKTOP-RAM20FI\\APRILIYA;Initial Catalog=DBAkademikADO;Integrated Security=True";
+        string connString = "Data Source=DESKTOP-9CO1LSM\\SQLDEVNEW;Initial Catalog=DBAkademikADO;Integrated Security=True";
 
         // SqlConnection object
         SqlConnection conn;
